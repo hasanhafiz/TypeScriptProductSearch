@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+
+Page    : Home Page
+Version : 1.0
+Author  : Surjith S M
+URI     : http://themeforest.net/user/surjithctly
+
+Copyright © All rights Reserved
+Surjith S M / @surjithctly
+
+-->
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!--========== Page Ttile ==========-->
+    <title>Product Landing Page Template</title>
+
+    <!-- Google Font -->
+    <link href='https://fonts.googleapis.com/css?family=Poppins:400,300,500,600,700' rel='stylesheet' type='text/css'>
+
+    <!-- CSS Plugin Files -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <!--========== Main Styles==========-->
+    <link href="assets/css/style.css" rel="stylesheet">
+
+    <!--========== HTML5 shim and Respond.js (Required) ==========-->
+    <!--[if lt IE 9]>
+    <script src="js/lib/html5shiv.min.js"></script>
+    <script src="js/lib/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body class="home" data-scroll-animation="true">
+
+    <!--==========Header==========-->
+    <header class="row alt-bg" id="header">
+        <nav class="navbar navbar-default navbar-fixed-top">
+            <div class="container">
+                <!--========== Brand and toggle get grouped for better mobile display ==========-->
+                <div class="navbar-header">
+                    <a class="navbar-brand" href="#header"><img src="assets/logo.png" class="white-logo" alt=""><img
+                            src="assets/logo.png" class="dark-logo" alt=""></a>
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
+                        data-target="#main-navbar" aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                </div>
+
+                <!--========== Collect the nav links, forms, and other content for toggling ==========-->
+                <div class="collapse navbar-collapse" id="main-navbar">
+                    <a href="#" class=" btn btn-warning pull-right hidden-sm hidden-xs">Back this
+                        project</a>
+                    <ul class="nav navbar-nav navbar-right">
+                        <li><a href="#product">Product</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                        <li><a href="#contact">contact</a></li>
+                    </ul>
+                </div>
+                <!--========== /.navbar-collapse ==========-->
+            </div>
+            <!--========== /.container-fluid ==========-->
+        </nav>
+    </header>
+
+    <!--==========Our Collection==========-->
+    <section class="row our-collection">
+        <div class="container">
+            <div class="row section-header wow fadeInUp">
+                <h2>Our Collection</h2>
+                <p>You are unique. You have unique style and you need a unique watch for you. Choose from our collection
+                    of watches.</p>
+            </div>
+
+            <div class="row g-3 mb-4 align-items-center">
+                <!-- Text Search Option Input -->
+                <div class="col-md-6">
+                    <input type="text" id="searchInput" class="form-control border-start-0 ps-0 form-control"
+                        placeholder="Search by product name...">
+                </div>
+
+                <!-- Category Filter Dropdown Option -->
+                <div class="col-md-4">
+                    <select id="categoryFilter" class="form-select form-control">
+                        <option value="all">All Categories</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Footwear">Footwear</option>
+                        <option value="Accessories">Accessories</option>
+                    </select>
+                </div>
+
+                <!-- Reset Filter Button -->
+                <div class="col-md-2">
+                    <button id="resetBtn" class="btn btn-outline-secondary w-100" style="height: 45px;">Clear
+                        Filters</button>
+                </div>
+
+            </div>
+
+            <div class="row collections" id="productGrid">
+                <!--==========Collection Items==========-->
+                <!-- <div class="col-sm-6 col-md-3 item wow fadeIn">
+                    <div class="row m0 featured-img">
+                        <img src="https://demo.web3canvas.com/themeforest/proland/images/collection-1.jpg" alt="">
+                    </div>
+                    <h4 class="title">Watch Limited Edition</h4>
+                    <h5 class="category">Stainless steel case</h5>
+                    <h4 class="price">$399</h4>
+                    <a href="#product-choose" class="btn">CHOOSE</a>
+                </div> -->
+            </div>
+
+            <!-- No Results Alert Feedback -->
+            <div id="noResults" class="alert alert-warning text-center hidden my-4" role="alert">
+                No products found matching your active criteria.
+            </div>
+        </div>
+    </section>
+    <!--==========Footer==========-->
+    <footer class="row">
+        <div class="container">
+            <div class="row m0 social-links">
+                <ul class="nav">
+                    <li class="wow fadeInUp"><a href="#"><i class="fa fa-facebook"></i></a></li>
+                    <li class="wow fadeInUp" data-wow-delay="0.1s"><a href="#"><i class="fa fa-twitter"></i></a></li>
+                    <li class="wow fadeInUp" data-wow-delay="0.2s"><a href="#"><i class="fa fa-linkedin"></i></a></li>
+                    <li class="wow fadeInUp" data-wow-delay="0.3s"><a href="#"><i class="fa fa-youtube"></i></a></li>
+                    <li class="wow fadeInUp" data-wow-delay="0.4s"><a href="#"><i class="fa fa-google-plus"></i></a>
+                    </li>
+                    <li class="wow fadeInUp" data-wow-delay="0.5s"><a href="#"><i class="fa fa-pinterest"></i></a></li>
+                </ul>
+            </div>
+            <div class="row m0 menu-rights">
+                <ul class="nav footer-menu">
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Mobile App</a></li>
+                    <li><a href="#">PressKit</a></li>
+                </ul>
+                <p>Copyright © 2016. Proland.
+                    <br class="small-divide"> All rights reserved
+                </p>
+            </div>
+        </div>
+    </footer>
+    <!--========== Javascript Files ==========-->
+
+    <!-- jQuery Latest -->
+
+    <script src="assets/js/jquery-2.2.0.min.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="assets/js/bootstrap.min.js"></script>
+
+    <!-- Main JS -->
+    <script src="assets/js/proland.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
